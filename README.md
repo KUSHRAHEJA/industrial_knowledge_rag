@@ -150,7 +150,31 @@ scratch.
 
 | Variable | Required | Purpose |
 |---|---|---|
-| `NVIDIA_API_KEY` | Yes | Auth for NVIDIA NIM (chat + embeddings), read via `python-dotenv` from `backend/.env` |
+| `NVIDIA_API_KEY` | Yes | Auth for NVIDIA NIM (chat + embeddings), read via `python-dotenv` from `backend/.env` locally, or injected directly as a platform env var in deployment |
+
+## Deploying a public demo link
+
+A `render.yaml` blueprint is included so anyone can spin up a public, clickable instance
+on [Render](https://render.com)'s free tier:
+
+1. Click **[Deploy to Render](https://render.com/deploy?repo=https://github.com/KUSHRAHEJA/industrial_knowledge_rag)**.
+2. Sign in / sign up for Render (free) and approve access to this repo.
+3. When prompted for the `NVIDIA_API_KEY` env var, paste your NVIDIA NIM key. It's stored
+   as a Render secret, never committed to the repo.
+4. Render builds and starts the service; you'll get a permanent `https://*.onrender.com`
+   URL you can share — clicking it opens the app directly, no setup needed on the
+   viewer's end.
+
+**Free-tier caveats** (fine for a hackathon demo, worth knowing):
+- The instance spins down after ~15 minutes of inactivity. The *first* request after that
+  can take 30-90 seconds (Render cold start, plus the app re-ingesting the sample docs
+  since free-tier storage is ephemeral and resets on restart).
+- Anyone with the link can use your NVIDIA API key's quota (upload docs, ask questions).
+  There's no auth/rate-limiting layer — acceptable for a time-boxed demo, not for
+  leaving the link up indefinitely.
+- Documents uploaded by viewers during a session are lost once the instance spins down
+  again (the 5 pre-loaded sample docs always come back since they're committed to the
+  repo and auto-re-ingested on startup).
 
 ## Known limitations (by design, for a hackathon prototype)
 
