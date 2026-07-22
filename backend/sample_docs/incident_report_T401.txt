@@ -1,0 +1,61 @@
+INCIDENT / NEAR-MISS REPORT
+Facility: Riverbend Processing Plant - Unit 3
+Report No.: INC-2026-0091
+Document Type: Incident Report
+
+Equipment Tag: T-401
+Equipment Description: Atmospheric Storage Tank, Process Water, 5,000 gal
+Location: Unit 3, Tank Farm
+
+Date of Incident: 2026-01-14
+Time: 10:35
+Reported By: Marcus Ibe
+Investigated By: Dana Whitfield, Plant Safety Manager
+Classification: Near-Miss, No Injury, No Environmental Release
+
+Description of Event:
+During a scheduled agitator seal replacement on T-401, a technician
+initiated the LOTO start-check step and found that the agitator motor
+briefly energized for approximately 1 second before the breaker tripped.
+Investigation determined that the MCC breaker for the T-401 agitator had
+been mis-labeled, and the technician had initially locked out an adjacent
+breaker feeding an unrelated pump (P-102) rather than the correct breaker
+for T-401's agitator motor.
+
+No personnel were in contact with the agitator shaft or coupling at the
+time of the brief energization. Work was immediately stopped and the area
+was re-verified.
+
+Root Cause:
+1. MCC panel labeling for T-401 agitator breaker did not match the current
+   as-built electrical drawing; label referenced an obsolete tag from a
+   prior plant numbering scheme.
+2. Existing LOTO procedure (SOP-LOTO-004, Rev. B at the time) did not
+   require an explicit start-check/attempt-to-start step after applying
+   locks, relying instead on breaker position verification alone.
+
+Corrective Actions:
+1. [COMPLETE] MCC panel re-labeled to match current electrical drawings,
+   verified by electrical engineering, 2026-01-20.
+2. [COMPLETE] SOP-LOTO-004 revised to Rev. C, adding mandatory start-check
+   step (Section 4.6) requiring an attempted start with a witness present
+   before work begins, effective 2025-11-01 (procedure revision issued
+   ahead of full rollout).
+3. [COMPLETE] All Unit 3 electrical panel labels audited against as-built
+   drawings; two additional mislabeled breakers found and corrected.
+4. [IN PROGRESS] Refresher LOTO training for all Unit 3 technicians,
+   emphasizing verification against as-built drawings rather than physical
+   labels alone. Target completion: 2026-08-01.
+
+Parameters Recorded:
+- Duration of unintended energization: approximately 1 second
+- Personnel exposed: 0 (no contact with moving parts)
+- Breaker involved: MCC-3B, Position 14 (mislabeled as T-401, actually fed
+  a sub-circuit near P-102)
+
+Related Documents:
+- SOP-LOTO-004 (Lockout/Tagout Procedure, revised as a result of this
+  incident)
+
+Status: CLOSED - Corrective actions 1-3 verified complete; action 4 tracked
+as open item with Unit 3 training coordinator.

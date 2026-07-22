@@ -1,0 +1,60 @@
+SAFETY PROCEDURE
+Facility: Riverbend Processing Plant
+Document No.: SOP-LOTO-004
+Document Type: Safety Procedure
+Revision: Rev. C
+Effective Date: 2025-11-01
+Review Cycle: Annual
+Approved By: Dana Whitfield, Plant Safety Manager
+
+Title: Lockout/Tagout (LOTO) Procedure for Rotating Equipment
+
+1. Purpose
+This procedure defines the mandatory steps for isolating hazardous energy
+sources on rotating equipment, including pumps, compressors, and agitators,
+prior to maintenance, inspection, or repair activities. Applies to equipment
+including but not limited to P-101, P-102, C-102, and all Unit 3 rotating
+machinery.
+
+2. Scope of Personnel
+This procedure applies to all maintenance technicians, contractors, and
+operations personnel performing work on rotating equipment where unexpected
+startup or release of stored energy could cause injury. Authorized personnel
+for Unit 3 include Marcus Ibe, Priya Raman, and Marcus Ibe's crew (MT-22xx
+certification series).
+
+3. Energy Sources to be Isolated
+- Electrical: Motor breaker at MCC panel must be racked out and locked.
+- Mechanical: Coupling guard removed only after breaker lockout confirmed.
+- Pneumatic/Hydraulic: Any auxiliary actuators must be bled to zero pressure.
+
+4. Procedure Steps
+4.1 Notify affected operations personnel and control room of intended outage.
+4.2 Identify all energy isolation points using the equipment-specific
+    isolation diagram (kept in the Unit 3 control room binder).
+4.3 Shut down equipment through normal operating controls.
+4.4 Isolate primary energy source (electrical breaker at MCC).
+4.5 Apply personal lock and tag to the isolation point. Each individual
+    working on the equipment must apply their own lock.
+4.6 Verify zero energy state by attempting a normal start (start-check)
+    with a second technician present as witness.
+4.7 Bleed any residual pneumatic or hydraulic pressure and verify at
+    local gauge.
+4.8 Document isolation on the LOTO log sheet, including technician name,
+    witness name, date, time, and equipment tag.
+4.9 Upon completion of work, remove tools, reinstall guards, and follow
+    reverse sequence to restore energy only after all personnel locks are
+    accounted for and removed.
+
+5. Related Records
+Isolation and restoration of energy under this procedure must be logged on
+the associated maintenance work order (e.g., WO-2026-0417 for P-101).
+
+6. Training Requirement
+All personnel listed in Section 2 must complete LOTO refresher training
+annually. Last plant-wide refresher: 2025-10-15.
+
+7. Incident History Reference
+See Incident Report INC-2026-0091 (T-401) for a near-miss related to
+incomplete isolation verification; corrective action from that incident
+added Step 4.6 (start-check with witness) to this revision.

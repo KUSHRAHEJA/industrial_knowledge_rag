@@ -1,0 +1,55 @@
+MAINTENANCE WORK ORDER
+Facility: Riverbend Processing Plant - Unit 3
+Work Order No.: WO-2026-0512
+Document Type: Maintenance Record
+
+Equipment Tag: HX-204
+Equipment Description: Shell-and-Tube Heat Exchanger, Process Cooling
+Location: Unit 3, Heat Exchanger Bank B
+
+Date Reported: 2026-04-18
+Date Completed: 2026-04-22
+Technician: Priya Raman (Cert #MT-2291-B)
+Supervisor Approval: Dana Whitfield
+
+Reported Issue:
+Process outlet temperature from HX-204 trending 6-8 degC above historical
+baseline over the past three weeks, indicating reduced heat transfer
+efficiency, likely due to tube-side fouling.
+
+Work Performed:
+1. Equipment isolated and locked out per SOP-LOTO-004; process side drained
+   and depressurized, cooling water side isolated at block valves.
+2. Removed floating head cover and tube bundle for inspection.
+3. Found moderate scale buildup (estimated 1.5 mm average thickness) on
+   tube-side surfaces, consistent with cooling water hardness.
+4. Hydroblasted tube bundle at 20,000 psi to remove scale deposits.
+5. Performed eddy current testing (ECT) on all 148 tubes; 3 tubes (tube
+   numbers 22, 87, and 88) showed wall loss exceeding 40 percent and were
+   plugged per standard practice rather than replaced.
+6. Re-gasketed floating head and channel cover with new spiral-wound
+   gaskets (Part No. GSK-HX204-SW).
+7. Hydrotested reassembled exchanger at 1.5x design pressure (330 psig) for
+   30 minutes, no leaks observed.
+8. Returned to service at 09:15 on 2026-04-22.
+
+Parameters Recorded:
+- Process outlet temp (pre-cleaning): 68 degC
+- Process outlet temp (post-cleaning): 59 degC
+- Tubes plugged: 3 of 148 (tubes 22, 87, 88)
+- Hydrotest pressure: 330 psig, 30 min hold, no leaks
+
+Parts Used:
+- Spiral-wound gasket set, GSK-HX204-SW
+- 3x tube plugs, Part No. PLUG-0.75IN
+
+Related Documents:
+- SOP-LOTO-004 (Lockout/Tagout Procedure)
+
+Recommendation:
+Cooling water hardness trending upward per water treatment logs; recommend
+coordination with water treatment group to evaluate scale inhibitor dosing
+to extend interval between cleanings. Current cleaning interval: ~18 months;
+target interval: 24 months.
+
+Status: CLOSED
